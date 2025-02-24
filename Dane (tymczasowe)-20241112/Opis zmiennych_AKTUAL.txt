@@ -1,0 +1,26 @@
+﻿# Opis zmiennych GUS – dane powiatowe
+
+XA03		Pracujący w rolnictwie jako w głównym miejscu pracy
+XA04		Pracujący w przemyśle jako w głównym miejscu pracy
+XA05		Pracujący w usługach jako w głównym miejscu pracy
+
+
+XA06		Stopa bezrobocia 
+XA17		Nakłady inwestycyjne w przedsiębiorstwach (w mln. zł)
+XA19		Ludność w wieku przedprodukcyjnym
+XA20		Ludność w wieku produkcyjnym
+XA21		Ludność w wieku poprodukcyjnym
+XA28		Liczba spółek w REGON
+XA29		Ludność ogółem
+XA30		Przeciętne wynagrodzenie Polska=100%
+XA45		Liczba aktywnych zawodowo
+XA46		Liczba pracujących
+
+XB03		Liczba dzieci na 1 miejsce w przedszkolu
+XB14		Liczba ludności na aptekę
+XB23		Miejsca w przedszkolach
+XB24		dzieci w wieku 3-6 lat
+
+XC05		Ofiary śmiertelne wypadków na 100.000 mieszkańców
+
+# UWAGA!!! Separatorem dziesiętnym jest przecinek (,); w pliku csv separatorem kolumny jest średnik (;)

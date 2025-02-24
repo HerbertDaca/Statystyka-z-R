@@ -1,0 +1,48 @@
+#decyzyjne drzewa implementacja
+library(dplyr)
+library(tidyverse)
+
+S <- read.csv("C:/Users/ziela/Documents/R/Statystyka/play_tennis_dataset.csv")
+
+entropy <- function(col){
+  freq_table <- table(col)
+  probs <- freq_table / sum(freq_table)
+  entropy_val <- -sum(probs*log2(probs))
+  return(entropy_val)
+}
+entropy(S$PlayTennis)
+
+
+S_Sunny <- S %>% filter(Outlook == "Sunny")
+entropy(S_Sunny$PlayTennis)
+
+
+S <- S %>% select(-Day)     #kolumna day nie jest potrzebna
+atributes <- lapply(S, unique)
+for (col_name in names(atributes)){
+  print(col_name)
+}
+for (col_name in names(atributes)){
+  for (val in atributes[[col_name]]){
+    new_S <- S[S[[col_name]] == val, ]
+    print(entropy(new_S$PlayTennis))
+  }
+  }
+
+
+atributes[[1]][1]
+names(atributes)[1]
+new_S <- S[S[[names(atributes)[1]]] == atributes[[1]][1],]
+                      
+gain <- function(df){
+  atributes <- lapply(df, unique)    # x <- df %>% map(unique)  
+  for (col_name in names(atributes)){
+    for (val in atributes[[col_name]]){
+      new_S <- S[S[[col_name]] == val, ]
+      print(entropy(new_S$PlayTennis))
+    }
+  }
+  }
+  
+  
+
