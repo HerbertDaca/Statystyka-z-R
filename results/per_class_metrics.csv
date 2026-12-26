@@ -1,0 +1,10 @@
+"model","class","precision","recall","f1","support"
+"Majority","setosa",0.333333333333333,1,0.5,50
+"Majority","versicolor",0,0,0,50
+"Majority","virginica",0,0,0,50
+"ID3","setosa",1,0.96,0.979591836734694,50
+"ID3","versicolor",0.846153846153846,0.88,0.862745098039216,50
+"ID3","virginica",0.88,0.88,0.88,50
+"CART_rpart","setosa",1,1,1,50
+"CART_rpart","versicolor",0.88,0.88,0.88,50
+"CART_rpart","virginica",0.88,0.88,0.88,50

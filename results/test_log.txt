@@ -1,0 +1,26 @@
+PASS: pure entropy 
+PASS: balanced entropy 
+PASS: empty entropy 
+PASS: perfect information gain with arbitrary target name 
+PASS: irrelevant feature has zero gain 
+PASS: first best attribute and deterministic tie 
+PASS: perfect training prediction 
+PASS: unseen branch and missing value fallback 
+PASS: single target column terminates with majority 
+PASS: pure node terminates immediately 
+PASS: XOR interaction remains learnable at zero first-step gain 
+PASS: conflicting duplicate features terminate 
+PASS: invalid missing training targets rejected 
+PASS: quantile preprocessing uses train only and covers extreme test values 
+PASS: constant numeric feature remains valid 
+PASS: stratification balances fold sizes 
+PASS: metric calculation and zero division policy 
+PASS: perfect metrics 
+PASS: metrics reject predictions outside class set 
+PASS: tree counts and depth 
+PASS: latest year ignores NA 
+PASS: decimal conversion keeps both comma and dot values 
+PASS: regional quartiles correctly distinguish 25 and 75 percent 
+PASS: PCA reconstructs sample covariance 
+PASS: weighted outer products 
+Total: 25 regression tests passed.

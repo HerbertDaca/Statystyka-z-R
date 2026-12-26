@@ -1,0 +1,9 @@
+R: R version 4.5.0 (2025-04-11)
+platform: x86_64-pc-linux-gnu
+rpart: 4.1.24
+seed: 42
+folds: 5
+dataset: datasets::iris (150 rows; 50 per species)
+ID3: 4 training-only quantile bins; multiway categorical splits; no pruning
+CART: raw continuous predictors; Gini; cp=0.01; minsplit=20; minbucket=7; maxdepth=30; xval=0
+metrics: pooled out-of-fold predictions; macro average across three classes; zero division = 0
