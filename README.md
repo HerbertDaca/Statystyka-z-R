@@ -1,4 +1,8 @@
 # Statistical Computing in R — Custom ID3 Decision Trees
+![Tests](https://github.com/HerbertDaca/Statystyka-z-R/actions/workflows/tests.yml/badge.svg)
+![R](https://img.shields.io/badge/R-4.5.0-blue)
+![ID3 Accuracy](https://img.shields.io/badge/ID3%20accuracy-90.67%25-brightgreen)
+![Validation](https://img.shields.io/badge/Validation-5--fold%20CV-blue)
 
 A portfolio of statistical computing exercises and a custom, entropy-based decision tree implemented in R. This revision turns the original exploratory tree-building script into a reproducible classification experiment, without replacing the original learning rule with a library classifier.
 
